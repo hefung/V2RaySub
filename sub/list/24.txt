@@ -1,5 +1,2 @@
-  - {name: 🇳🇿 新西兰 V2CROSS.COM, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇮🇷 伊朗 V2CROSS.COM, server: 109.94.164.74, port: 2080, type: vmess, uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false}
-  - {name: 🇳🇿 新西兰 V2CROSS.COM 2, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇮🇷 伊朗 V2CROSS.COM 2, server: 109.94.164.74, port: 2080, type: vmess, uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false}
-  - {name: 🇮🇷 伊朗 V2CROSS.COM 3, server: Ir.wbzo.ir, port: 2080, type: vmess, uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false}
+  - {name: 🇳🇿 新西兰 V2CROSS.COM, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇳🇿 新西兰 V2CROSS.COM 2, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
