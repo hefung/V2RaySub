@@ -1,3 +1,2 @@
-  - {name: 🇳🇿 新西兰 V2CROSS.COM, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 🇺🇸 美国 CloudFlare节点, server: continent-urw-caribbean-respective.trycloudflare.com, port: 443, type: vmess, uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: continent-urw-caribbean-respective.trycloudflare.com, network: ws, ws-opts: {path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm, headers: {Host: continent-urw-caribbean-respective.trycloudflare.com}}}
-  - {name: 🇳🇿 新西兰 V2CROSS.COM 2, server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇳🇿 新西兰 V2CROSS.COM, server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇳🇿 新西兰 V2CROSS.COM 2, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
