@@ -17,887 +17,944 @@ dns:
   - https://dns.google/dns-query
   - tls://dns.google:853
 proxies:
-- name: 🇺🇸US-185.230.230.18-0120 | 192.433MB
-  server: 185.230.230.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-95.215.201.18-0172 | 166.545MB
-  server: 95.215.201.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-193.151.160.9-0122 | 162.797MB
+- name: 🇺🇸US-193.151.160.9-0170 | 290.097MB
   server: 193.151.160.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-45.86.51.18-0118 | 153.411MB
+- name: 🇺🇸US-185.230.230.18-0120 | 267.937MB
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-45.86.51.18-0119 | 195.027MB
   server: 45.86.51.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-137.184.89.151-0125 | 111.404MB
-  server: 137.184.89.151
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-193.151.163.18-0119 | 99.142MB
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-84.20.27.183-0121 | 98.426MB
+- name: 🇺🇸US-84.20.27.183-0175 | 191.796MB
   server: 84.20.27.183
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-193.151.160.18-0132 | 97.227MB
-  server: 193.151.160.18
+- name: 🇺🇸US-193.151.163.18-0121 | 181.567MB
+  server: 193.151.163.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.121.43.231-0129 | 96.377MB
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.121.43.18-0123 | 94.72MB
-  server: 38.121.43.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.121.43.225-0126 | 85.994MB
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-108.181.124.226-5143 | 84.058MB
-  server: 108.181.124.226
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-- name: AE-151.241.19.29-0165 | 83.815MB
-  server: 151.241.19.29
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-167.88.63.99-0130 | 81.888MB
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.22.17.129-0128 | 80.943MB
-  server: 38.22.17.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: AE-151.241.19.36-0150 | 78.928MB
+- name: AE-151.241.19.36-0174 | 154.641MB
   server: 151.241.19.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.210-0145 | 71.983MB
-  server: 82.38.31.210
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.205-0176 | 70.449MB
-  server: 82.38.31.205
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.213-0153 | 69.186MB
-  server: 82.38.31.213
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱NL-109.201.152.181-0210 | 69.145MB
-  server: 109.201.152.181
-  port: 443
-  type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-- name: 🇬🇧GB-82.38.31.208-0171 | 68.632MB
-  server: 82.38.31.208
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.212-0183 | 68.328MB
-  server: 82.38.31.212
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.193-0188 | 67.967MB
-  server: 82.38.31.193
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱NL-193.29.139.198-0179 | 67.511MB
-  server: 193.29.139.198
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.214-0151 | 67.237MB
-  server: 82.38.31.214
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.194-0166 | 66.926MB
-  server: 82.38.31.194
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: IT-202.50.253.18-0162 | 66.618MB
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.45-0163 | 66.312MB
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.186-0157 | 66.217MB
-  server: 82.38.31.186
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.203-0148 | 66.085MB
-  server: 82.38.31.203
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: IT-202.50.253.27-0170 | 66.047MB
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.192-0167 | 65.785MB
-  server: 82.38.31.192
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: IT-202.50.253.54-0180 | 65.561MB
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.72-0154 | 65.082MB
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.81-0152 | 64.592MB
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.202-0141 | 64.502MB
-  server: 82.38.31.202
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: IT-202.50.253.63-0161 | 64.43MB
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.99-0159 | 64.091MB
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.128.66.32-0190 | 63.826MB
-  server: 38.128.66.32
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-169.197.142.68-0142 | 63.791MB
-  server: 169.197.142.68
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.180-0143 | 63.633MB
-  server: 82.38.31.180
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.190-0146 | 63.493MB
-  server: 82.38.31.190
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: IT-202.50.253.36-0149 | 63.32MB
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-173.244.56.6-0131 | 63.285MB
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧GB-82.38.31.187-0175 | 63.216MB
-  server: 82.38.31.187
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.181-0137 | 62.958MB
-  server: 82.38.31.181
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.110.60.9-0186 | 62.924MB
-  server: 82.110.60.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-172.111.36.123-0184 | 62.907MB
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.191-0140 | 62.347MB
-  server: 82.38.31.191
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-173.244.56.9-0127 | 62.113MB
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇳🇱NL-193.29.139.168-0133 | 61.864MB
-  server: 193.29.139.168
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-- name: UA-185.164.175.81-0173 | 61.864MB
-  server: 185.164.175.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-193.29.139.223-0147 | 61.749MB
-  server: 193.29.139.223
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.216-0136 | 61.683MB
+- name: 🇬🇧GB-82.38.31.216-0138 | 109.766MB
   server: 82.38.31.216
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-149.40.57.138-0144 | 61.634MB
-  server: 149.40.57.138
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-202.50.253.90-0226 | 61.617MB
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-162.251.62.31-0181 | 61.568MB
-  server: 162.251.62.31
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.22.17.219-0155 | 60.872MB
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-185.176.206.9-0124 | 60.76MB
-  server: 185.176.206.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-23.150.152.38-0185 | 60.569MB
-  server: 23.150.152.38
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.207-0156 | 60.317MB
-  server: 82.38.31.207
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.206-0158 | 60.317MB
-  server: 82.38.31.206
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-38.91.107.188-0177 | 60.144MB
-  server: 38.91.107.188
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-149.40.57.134-0134 | 59.787MB
-  server: 149.40.57.134
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬SG-149.88.107.74-0196 | 59.572MB
-  server: 149.88.107.74
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱NL-193.29.139.147-0135 | 58.607MB
-  server: 193.29.139.147
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-138.197.89.234-0200 | 58.518MB
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-- name: CH-186.190.215.251-0198 | 58.15MB
-  server: 186.190.215.251
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SE-138.199.55.243-0191 | 57.946MB
-  server: 138.199.55.243
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.91.100.39-0194 | 57.258MB
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦CA-137.184.174.93-0199 | 57.005MB
-  server: 137.184.174.93
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬SG-149.88.107.47-0205 | 55.475MB
-  server: 149.88.107.47
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-172.111.38.72-0240 | 55.105MB
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬SG-149.88.106.74-0195 | 54.688MB
-  server: 149.88.106.74
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷FR-38.109.228.110-0189 | 48.408MB
-  server: 38.109.228.110
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬SG-149.88.106.73-0207 | 42.965MB
-  server: 149.88.106.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸ES-108.181.121.170-0206 | 42.136MB
-  server: 108.181.121.170
+- name: 🇳🇱NL-108.181.124.226-5152 | 106.435MB
+  server: 108.181.124.226
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇬🇧GB-142.202.51.22-0174 | 41.531MB
-  server: 142.202.51.22
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷FR-23.162.152.22-0193 | 40.735MB
-  server: 23.162.152.22
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬SG-68.183.227.4-0203 | 40.134MB
-  server: 68.183.227.4
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧GB-82.38.31.176-0266 | 39.783MB
-  server: 82.38.31.176
+  password: 6daLqV3AjUb3
+- name: 🇳🇱NL-193.29.139.198-0146 | 105.226MB
+  server: 193.29.139.198
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-149.40.57.133-0192 | 39.714MB
-  server: 149.40.57.133
+- name: AE-151.241.19.29-0173 | 102.296MB
+  server: 151.241.19.29
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-216.106.178.169-0160 | 39.13MB
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.66-0215 | 38.985MB
-  server: 82.38.31.66
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-178.83.185.156-0224 | 38.699MB
-  server: 178.83.185.156
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.48-0217 | 38.647MB
-  server: 82.38.31.48
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.199-0249 | 37.635MB
-  server: 82.38.31.199
+- name: 🇬🇧GB-82.38.31.186-0139 | 101.445MB
+  server: 82.38.31.186
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇫🇷FR-167.17.64.27-0201 | 37.338MB
-  server: 167.17.64.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.162-0216 | 36.393MB
-  server: 82.38.31.162
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-38.114.120.221-0313 | 34.759MB
-  server: 38.114.120.221
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.35-0220 | 30.472MB
-  server: 82.38.31.35
+- name: 🇬🇧GB-82.38.31.214-0134 | 101.223MB
+  server: 82.38.31.214
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.61-0222 | 27.784MB
-  server: 82.38.31.61
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.180-0182 | 100.695MB
+  server: 82.38.31.180
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.47-0218 | 25.018MB
-  server: 82.38.31.47
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-193.29.139.168-0144 | 100.345MB
+  server: 193.29.139.168
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.46-0223 | 24.846MB
-  server: 82.38.31.46
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.49-0221 | 24.679MB
-  server: 82.38.31.49
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇬🇧GB-82.38.31.62-0225 | 24.451MB
-  server: 82.38.31.62
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇫🇷FR-167.17.64.175-0202 | 24.153MB
-  server: 167.17.64.175
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB-82.38.31.217-0169 | 23.235MB
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: 🇬🇧GB-82.38.31.217-0176 | 99.783MB
   server: 82.38.31.217
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-198.244.202.215-0178 | 22.553MB
-  server: 198.244.202.215
-  port: 19999
+- name: 🇨🇦CA-137.184.174.93-0179 | 99.44MB
+  server: 137.184.174.93
+  port: 8080
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ZA-102.133.165.160-0229 | 22.415MB
-  server: 102.133.165.160
-  port: 16233
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧GB-82.38.31.193-0181 | 98.93MB
+  server: 82.38.31.193
+  port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-- name: 🇫🇷FR-167.17.64.22-0212 | 22.398MB
-  server: 167.17.64.22
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-185.176.206.9-0142 | 98.342MB
+  server: 185.176.206.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ZA-102.37.156.224-0230 | 21.778MB
-  server: 102.37.156.224
+- name: 🇬🇧GB-82.38.31.208-0147 | 97.885MB
+  server: 82.38.31.208
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.184-0141 | 96.658MB
+  server: 82.38.31.184
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.187-0178 | 96.256MB
+  server: 82.38.31.187
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.194-0143 | 95.502MB
+  server: 82.38.31.194
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.178-0244 | 95.227MB
+  server: 82.38.31.178
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-193.29.139.147-0140 | 95.032MB
+  server: 193.29.139.147
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-109.201.152.181-0197 | 94.798MB
+  server: 109.201.152.181
   port: 443
   type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
+- name: 🇬🇧GB-82.38.31.210-0137 | 94.028MB
+  server: 82.38.31.210
+  port: 8080
+  type: ss
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇨🇦CA-51.222.136.236-0231 | 21.481MB
-  server: 51.222.136.236
-  port: 8882
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.192-0171 | 93.952MB
+  server: 82.38.31.192
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.179-0150 | 93.496MB
+  server: 82.38.31.179
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.189-0167 | 93.496MB
+  server: 82.38.31.189
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.191-0145 | 93.383MB
+  server: 82.38.31.191
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.212-0156 | 92.971MB
+  server: 82.38.31.212
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.205-0135 | 92.784MB
+  server: 82.38.31.205
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-193.29.139.223-0129 | 92.562MB
+  server: 193.29.139.223
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: IT-202.50.253.36-0158 | 91.069MB
+  server: 202.50.253.36
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: 🇫🇷FR-172.99.189.142-0264 | 19.733MB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.231-0127 | 90.641MB
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.181-0168 | 90.641MB
+  server: 82.38.31.181
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.206-0160 | 89.312MB
+  server: 82.38.31.206
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: IT-202.50.253.72-0152 | 88.832MB
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.213-0133 | 88.628MB
+  server: 82.38.31.213
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.202-0189 | 87.755MB
+  server: 82.38.31.202
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.203-0136 | 87.589MB
+  server: 82.38.31.203
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸US-38.22.17.129-0132 | 87.16MB
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.207-0151 | 86.154MB
+  server: 82.38.31.207
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: IT-202.50.253.45-0159 | 85.329MB
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.190-0166 | 84.891MB
+  server: 82.38.31.190
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: IT-202.50.253.27-0157 | 84.673MB
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-172.111.36.123-0126 | 84.58MB
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.63-0162 | 83.573MB
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: UA-185.164.175.81-0154 | 83.392MB
+  server: 185.164.175.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-193.151.160.18-0122 | 83.362MB
+  server: 193.151.160.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.81-0163 | 82.149MB
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.54-0155 | 79.937MB
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.225-0125 | 79.909MB
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.99-0161 | 79.607MB
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.134-0153 | 79.225MB
+  server: 149.40.57.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-202.50.253.18-0148 | 78.288MB
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-169.197.142.68-0124 | 75.161MB
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-173.244.56.6-0131 | 73.12MB
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸US-38.22.17.219-0164 | 70.837MB
+  server: 38.22.17.219
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.110.60.9-0169 | 66.161MB
+  server: 82.110.60.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.121.43.18-0123 | 65.972MB
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-167.88.63.99-0128 | 65.71MB
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-173.244.56.9-0192 | 65.431MB
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸US-149.40.57.133-0206 | 64.18MB
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-162.251.62.31-0172 | 63.668MB
+  server: 162.251.62.31
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH-186.190.215.251-0180 | 63.181MB
+  server: 186.190.215.251
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.91.107.188-0183 | 61.848MB
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.138-0149 | 61.782MB
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷FR-172.99.189.142-0187 | 60.585MB
   server: 172.99.189.142
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CH-23.166.88.127-0187 | 19.668MB
-  server: 23.166.88.127
+- name: IT-202.50.253.90-0204 | 59.896MB
+  server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-15.204.247.244-0234 | 18.811MB
-  server: 15.204.247.244
-  port: 443
+- name: 🇬🇧GB-142.202.51.22-0203 | 57.629MB
+  server: 142.202.51.22
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: 🇺🇸US-15.204.233.41-0233 | 12.782MB
-  server: 15.204.233.41
-  port: 8882
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.91.100.39-0202 | 55.581MB
+  server: 38.91.100.39
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: 🇰🇷KR-132.145.80.230-1049 | 12.603MB
-  server: 132.145.80.230
-  port: 80
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: kr02.a0a.xyz
-- name: 🇨🇦CA-51.222.12.127-0236 | 11.405MB
-  server: 51.222.12.127
-  port: 445
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷FR-23.162.152.22-0191 | 54.393MB
+  server: 23.162.152.22
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: 🇨🇦CA-51.222.155.32-0245 | 8.543MB
-  server: 51.222.155.32
-  port: 5003
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SE-138.199.55.243-0188 | 52.637MB
+  server: 138.199.55.243
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: g5MeD6Ft3CWlJId
-- name: 🇺🇸US-15.204.246.108-0235 | 8.065MB
-  server: 15.204.246.108
-  port: 8881
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-95.215.201.18-0184 | 51.069MB
+  server: 95.215.201.18
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: 🇨🇦CA-51.222.141.125-0238 | 7.924MB
-  server: 51.222.141.125
-  port: 445
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬SG-149.88.107.74-0177 | 50.7MB
+  server: 149.88.107.74
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: AT-152.53.1.57-0247 | 6.905MB
-  server: 152.53.1.57
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷FR-38.109.228.110-0195 | 45.285MB
+  server: 38.109.228.110
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-23.150.152.38-0193 | 43.514MB
+  server: 23.150.152.38
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-198.244.202.215-0209 | 42.981MB
+  server: 198.244.202.215
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-198.244.201.129-0205 | 41.509MB
+  server: 198.244.201.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.128.66.32-0185 | 40.218MB
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IT-57.131.27.21-5149 | 33.39MB
+  server: 57.131.27.21
   port: 8388
   type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇬🇧GB-146.70.61.37-0130 | 32.651MB
+  server: 146.70.61.37
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇺🇸US-138.197.89.234-0199 | 32.242MB
+  server: 138.197.89.234
+  port: 28960
+  type: ss
   cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-- name: 🇨🇦CA-51.79.85.185-0457 | 6.879MB
-  server: 51.79.85.185
-  port: 8118
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇸🇬SG-149.88.106.74-0198 | 30.448MB
+  server: 149.88.106.74
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: 🇭🇰HK-213.176.92.148-0227 | 6.859MB
-  server: 213.176.92.148
-  port: 40647
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷FR-167.17.64.27-0208 | 28.283MB
+  server: 167.17.64.27
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇯🇵JP-168.138.205.100-0272 | 5.787MB
-  server: jpa.123069.xyz
-  port: 53758
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-216.106.178.169-0194 | 27.383MB
+  server: 216.106.178.169
+  port: 19999
   type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇪🇸ES-5.188.181.201-0265 | 5.617MB
-  server: 5.188.181.201
-  port: 9025
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬SG-149.88.106.73-0196 | 26.818MB
+  server: 149.88.106.73
+  port: 19999
   type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
-- name: 🇪🇸ES-5.188.181.201-0253 | 5.567MB
-  server: 5.188.181.201
-  port: 9003
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬SG-149.88.107.47-0200 | 24.664MB
+  server: 149.88.107.47
+  port: 19999
   type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-- name: 🇪🇸ES-5.188.181.201-0263 | 5.087MB
-  server: 5.188.181.201
-  port: 9005
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-172.111.38.72-0186 | 23.67MB
+  server: 172.111.38.72
+  port: 19999
   type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-- name: 🇪🇸ES-5.188.181.201-0254 | 4.946MB
-  server: 5.188.181.201
-  port: 9042
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇪🇸ES-5.188.181.201-5149 | 4.578MB
-  server: 5.188.181.201
-  port: 9040
-  type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-- name: 🇯🇵JP-168.138.205.100-0268 | 3.78MB
-  server: 168.138.205.100
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇪🇸ES-5.188.181.201-0259 | 3.086MB
-  server: 5.188.181.201
-  port: 9029
-  type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-- name: 🇪🇸ES-5.188.181.201-0261 | 2.976MB
-  server: 5.188.181.201
-  port: 9037
-  type: ss
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-- name: 🇪🇸ES-5.188.181.201-7355 | 2.917MB
-  server: 5.188.181.201
-  port: 9041
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇪🇸ES-5.188.181.201-0260 | 2.798MB
-  server: 5.188.181.201
-  port: 9019
-  type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-- name: CH-79.127.184.104-0211 | 2.203MB
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH-79.127.184.104-0226 | 23.461MB
   server: 79.127.184.104
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸ES-5.188.181.201-7359 | 2.139MB
-  server: 5.188.181.201
-  port: 9030
+- name: 🇸🇬SG-68.183.227.4-0201 | 23.424MB
+  server: 68.183.227.4
+  port: 8080
   type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇬🇧GB-82.38.31.218-0282 | 1.466MB
-  server: 82.38.31.218
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: CH-23.166.88.127-0233 | 21.778MB
+  server: 23.166.88.127
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷FR-167.17.64.175-0210 | 21.758MB
+  server: 167.17.64.175
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.61-0215 | 21.56MB
+  server: 82.38.31.61
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-15.204.247.206-0232 | 1.449MB
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-38.114.120.221-0279 | 20.928MB
+  server: 38.114.120.221
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.66-0220 | 20.751MB
+  server: 82.38.31.66
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇫🇷FR-167.17.64.22-0190 | 20.658MB
+  server: 167.17.64.22
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-82.38.31.62-0216 | 19.938MB
+  server: 82.38.31.62
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.47-0217 | 19.707MB
+  server: 82.38.31.47
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-178.83.185.156-0219 | 19.47MB
+  server: 178.83.185.156
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.49-0212 | 19.339MB
+  server: 82.38.31.49
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.48-0213 | 19.254MB
+  server: 82.38.31.48
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.162-0218 | 18.423MB
+  server: 82.38.31.162
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.35-0214 | 12.765MB
+  server: 82.38.31.35
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.46-0211 | 11.856MB
+  server: 82.38.31.46
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇺🇸US-137.184.89.151-0118 | 9.054MB
+  server: 137.184.89.151
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸ES-108.181.121.170-0221 | 8.544MB
+  server: 108.181.121.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇩🇪DE-57.129.113.16-0230 | 8.389MB
+  server: 57.129.113.16
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: ZA-102.37.156.224-0223 | 6.955MB
+  server: 102.37.156.224
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+- name: ZA-102.133.165.160-0224 | 6.259MB
+  server: 102.133.165.160
+  port: 16233
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+- name: 🇨🇦CA-51.222.136.236-0235 | 6.142MB
+  server: 51.222.136.236
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸US-15.204.247.206-0240 | 5.927MB
   server: 15.204.247.206
   port: 4444
   type: ss
   cipher: aes-256-gcm
   password: pKEW8JPByTVTLtM
-- name: 🇯🇵JP-84.247.155.196-0271 | 1.316MB
-  server: 84.247.155.196
-  port: 80
+- name: 🇺🇸US-15.204.233.41-0227 | 5.353MB
+  server: 15.204.233.41
+  port: 8882
   type: ss
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵JP-84.247.155.196-0243 | 1.311MB
-  server: 84.247.155.196
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸US-15.204.246.108-0242 | 5.233MB
+  server: 15.204.246.108
+  port: 8881
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸US-15.204.247.244-0231 | 4.459MB
+  server: 15.204.247.244
   port: 443
   type: ss
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇬🇧GB-82.38.31.219-0267 | 1.302MB
-  server: 82.38.31.219
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇺🇸US-15.204.246.132-0237 | 1.301MB
+  password: pKEW8JPByTVTLtM
+- name: 🇺🇸US-15.204.246.132-0241 | 4.29MB
   server: 15.204.246.132
   port: 7307
   type: ss
   cipher: aes-256-gcm
   password: FoOiGlkAA9yPEGP
-- name: 🇬🇧GB-94.156.250.148-0246 | 1.298MB
+- name: 🇬🇧GB-94.156.250.148-0238 | 4.107MB
   server: 94.156.250.148
   port: 7001
   type: ss
   cipher: aes-256-gcm
   password: RexnBgU7EV5ADxG
-- name: 🇺🇸US-157.254.38.210-0251 | 1.161MB
+- name: 🇨🇦CA-51.222.141.125-0237 | 4.092MB
+  server: 51.222.141.125
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: RELAY-141.193.213.20-0266 | 3.709MB
+  server: news.zoom.us
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇪🇸ES-5.188.181.201-0245 | 2.847MB
+  server: 5.188.181.201
+  port: 9042
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇪🇸ES-5.188.181.201-7342 | 2.476MB
+  server: 5.188.181.201
+  port: 9030
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇪🇸ES-5.188.181.201-7340 | 2.207MB
+  server: 5.188.181.201
+  port: 9037
+  type: ss
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
+- name: 🇨🇦CA-51.222.12.127-0251 | 1.996MB
+  server: 51.222.12.127
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 🇯🇵JP-168.138.205.100-0265 | 1.928MB
+  server: 168.138.205.100
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: AT-152.53.1.57-0247 | 1.868MB
+  server: 152.53.1.57
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇬🇧GB-82.38.31.176-0229 | 1.445MB
+  server: 82.38.31.176
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇨🇦CA-51.79.85.185-0243 | 1.327MB
+  server: 51.79.85.185
+  port: 8118
+  type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: 🇪🇸ES-5.188.181.201-0253 | 1.275MB
+  server: 5.188.181.201
+  port: 9027
+  type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇬🇧GB-82.38.31.219-0270 | 0.879MB
+  server: 82.38.31.219
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇨🇦CA-51.222.155.32-0460 | 0.806MB
+  server: 51.222.155.32
+  port: 5003
+  type: ss
+  cipher: aes-256-gcm
+  password: g5MeD6Ft3CWlJId
+- name: 🇪🇸ES-5.188.181.201-0262 | 0.769MB
+  server: 5.188.181.201
+  port: 9031
+  type: ss
+  cipher: aes-256-cfb
+  password: BwcAUZk8hUFAkDGN
+- name: 🇬🇧GB-141.98.101.178-0482 | 0.665MB
+  server: 141.98.101.178
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧GB-141.98.101.182-0225 | 0.615MB
+  server: 141.98.101.182
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧GB-141.98.101.181-0481 | 0.574MB
+  server: 141.98.101.181
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧GB-141.98.101.179-0234 | 0.568MB
+  server: 141.98.101.179
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: RELAY-141.193.213.21-0268 | 0.481MB
+  server: 141.193.213.21
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: RELAY-141.193.213.20-0236 | 0.466MB
+  server: 141.193.213.20
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇯🇵JP-168.138.205.100-0255 | 0.448MB
+  server: jpa.123069.xyz
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇺🇸US-157.254.38.210-0252 | 0.393MB
   server: sclass-c2.catcat321.com
   port: 20003
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇺🇸US-198.98.53.130-0197 | 1.16MB
+- name: 🇺🇸US-198.98.53.130-0274 | 0.289MB
   server: 198.98.53.130
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: eDfN7SODQceIOmIAbtJJtK
-- name: 🇮🇳IN-152.67.8.205-0248 | 1.085MB
-  server: 152.67.8.205
+- name: 🇪🇸ES-5.188.181.201-0260 | 0.274MB
+  server: 5.188.181.201
+  port: 9025
+  type: ss
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+- name: 🇪🇸ES-5.188.181.201-5286 | 0.25MB
+  server: 5.188.181.201
+  port: 9040
+  type: ss
+  cipher: aes-256-cfb
+  password: p9z5BVADH2YFs3MN
+- name: 🇯🇵JP-84.247.155.196-0272 | 0.189MB
+  server: 84.247.155.196
   port: 80
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  servername: 🇮🇳IN-152.67.8.205-0248 | 1.085MB
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇬🇧GB-141.98.101.179-5172 | 1.075MB
-  server: 141.98.101.179
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇪🇸ES-5.188.181.201-5157 | 0.092MB
+  server: 5.188.181.201
+  port: 9005
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: 🇪🇸ES-5.188.181.201-5158 | 0.065MB
+  server: 5.188.181.201
+  port: 9003
+  type: ss
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+- name: 🇪🇸ES-5.188.181.201-5161 | 0.046MB
+  server: 5.188.181.201
+  port: 9041
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇬🇧GB-82.38.31.218-0239 | 0.044MB
+  server: 82.38.31.218
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇯🇵JP-84.247.155.196-0267 | 0.043MB
+  server: 84.247.155.196
   port: 443
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧GB-141.98.101.182-5152 | 0.935MB
-  server: 141.98.101.182
-  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇭🇰HK-213.176.92.148-0222 | 0.038MB
+  server: 213.176.92.148
+  port: 40647
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇷🇺RU-130.49.189.158-0280 | 0.682MB
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇷🇺RU-130.49.189.158-0453 | 0.03MB
   server: 130.49.189.158
   port: 43558
   type: ss
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇬🇧GB-141.98.101.181-0481 | 0.365MB
-  server: 141.98.101.181
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧GB-141.98.101.178-0482 | 0.362MB
-  server: 141.98.101.178
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇺🇸US-23.230.52.119-0281 | 0.357MB
-  server: 23.230.52.119
-  port: 42878
+- name: 🇬🇧GB-82.38.31.199-0269 | 0.015MB
+  server: 82.38.31.199
+  port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-- name: 🇭🇰HK-156.245.232.239-0275 | 0.312MB
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇭🇰HK-156.245.232.239-0278 | 0.006MB
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -909,23 +966,29 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷KR-211.233.33.228-0283 | 0.283MB
-  server: 211.233.33.228
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-- name: 🇩🇪DE-156.67.120.205-0284 | 0.208MB
+- name: 🇩🇪DE-156.67.120.205-0276 | 0.0MB
   server: 156.67.120.205
   port: 51628
   type: ss
   cipher: chacha20-ietf-poly1305
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-- name: RELAY-23.227.38.33-4786 | 0.12MB
-  server: shopify.com
+- name: 🇺🇸US-23.230.52.119-0275 | 0.0MB
+  server: 23.230.52.119
+  port: 42878
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+- name: 🇺🇸US-45.9.10.103-4791 | 0.0MB
+  server: 45.9.10.103
+  port: 443
+  type: trojan
+  password: WpfQAbO2wg
+  skip-cert-verify: false
+- name: RELAY-104.17.171.34-1082 | 0.0MB
+  server: 104.17.171.34
   port: 80
   type: vmess
-  uuid: 353bbf5f-a264-4731-e735-984e611c2e01
+  uuid: 60be5ddb-c9f1-48ec-b0ee-f6bd4364b3ce
   alterId: 0
   cipher: auto
   tls: false
@@ -934,39 +997,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: tgus.cloudflare.quest
-- name: RELAY-188.114.97.111-5486 | 0.111MB
-  server: 188.114.97.111
-  port: 443
-  type: vmess
-  uuid: 9e6ceeff-2546-3690-ac00-6fcdf31dec94
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: RELAY-188.114.97.111-5486 | 0.111MB
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇬🇧GB-82.38.31.189-0168 | 0.102MB
-  server: 82.38.31.189
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.179-0139 | 0.077MB
-  server: 82.38.31.179
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇬🇧GB-82.38.31.184-0138 | 0.072MB
-  server: 82.38.31.184
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇰🇷KR-152.69.230.170-0116 | 0.063MB
+      Host: ccs.hostmjj.com
+- name: 🇰🇷KR-152.69.230.170-0116 | 0.0MB
   server: 152.69.230.170
   port: 80
   type: vmess
@@ -978,7 +1010,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷KR-13.124.228.70-0115 | 0.04MB
+- name: 🇰🇷KR-13.124.228.70-0115 | 0.0MB
   server: 13.124.228.70
   port: 42517
   type: vmess
@@ -990,7 +1022,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷KR-43.200.177.138-0114 | 0.029MB
+- name: 🇰🇷KR-43.200.177.138-0114 | 0.0MB
   server: 43.200.177.138
   port: 42517
   type: vmess
@@ -1002,7 +1034,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷KR-193.122.110.139-0113 | 0.012MB
+- name: 🇰🇷KR-193.122.110.139-0113 | 0.0MB
   server: 193.122.110.139
   port: 80
   type: vmess
@@ -1090,12 +1122,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: PCnnH6SQSnfoS27
-- name: 🇬🇧GB-198.244.201.129-0182 | 0.0MB
-  server: 198.244.201.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: RELAY-104.19.174.68-0103 | 0.0MB
   server: www.digitalocean.com
   port: 80
@@ -1362,6 +1388,20 @@ proxies:
     path: /
     headers:
       Host: lg1.trump2023.us
+- name: 🇩🇪DE-172.104.240.130-0207 | 0.0MB
+  server: 172.104.240.130
+  port: 8080
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlesse.fsonwon.tech
 - name: RELAY-203.24.108.8-0080 | 0.0MB
   server: 203.24.108.8
   port: 443
@@ -1390,20 +1430,6 @@ proxies:
     path: /
     headers:
       Host: lg1.trump2023.us
-- name: 🇺🇸US-156.229.161.246-0204 | 0.0MB
-  server: v53.emfast.top
-  port: 8881
-  type: vmess
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: pull.free.video.10010.com
 - name: RELAY-185.162.228.229-0078 | 0.0MB
   server: 185.162.228.229
   port: 443
@@ -1446,27 +1472,6 @@ proxies:
     path: /
     headers:
       Host: oplg1.zhujicn2.com
-- name: 🇺🇸US-43.110.53.59-0208 | 0.0MB
-  server: 43.110.53.59
-  port: 443
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇺🇸US-204.12.225.226-0209 | 0.0MB
-  server: 204.12.225.226
-  port: 443
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: 🇺🇸US-204.12.225.226-0209 | 0.0MB
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: avgobeat.org
 - name: RELAY-190.93.245.3-0075 | 0.0MB
   server: 190.93.245.3
   port: 443
@@ -1509,34 +1514,6 @@ proxies:
     path: /
     headers:
       Host: oplg1.zhujicn2.com
-- name: 🇩🇪DE-172.104.240.130-0213 | 0.0MB
-  server: vlesse.fsonwon.tech
-  port: 8080
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vlesse.fsonwon.tech
-- name: 🇩🇪DE-172.104.240.130-0214 | 0.0MB
-  server: vlesse.fsonwon.tech
-  port: 443
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vlesse.fsonwon.tech
 - name: RELAY-188.114.99.10-0072 | 0.0MB
   server: 188.114.99.10
   port: 443
@@ -1593,12 +1570,20 @@ proxies:
     path: /
     headers:
       Host: oplg1.zhujicn2.com
-- name: 🇩🇪DE-57.129.113.16-0219 | 0.0MB
-  server: 57.129.113.16
-  port: 8388
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: RELAY-203.30.188.189-0068 | 0.0MB
+  server: 203.30.188.189
+  port: 443
+  type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: oplg1.zhujicn2.com
 proxy-groups:
 - name: Global ©️
   type: select
@@ -1655,180 +1640,185 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - 🇺🇸US-185.230.230.18-0120 | 192.433MB
-  - 🇺🇸US-95.215.201.18-0172 | 166.545MB
-  - 🇺🇸US-193.151.160.9-0122 | 162.797MB
-  - 🇺🇸US-45.86.51.18-0118 | 153.411MB
-  - 🇺🇸US-137.184.89.151-0125 | 111.404MB
-  - 🇺🇸US-193.151.163.18-0119 | 99.142MB
-  - 🇺🇸US-84.20.27.183-0121 | 98.426MB
-  - 🇺🇸US-193.151.160.18-0132 | 97.227MB
-  - 🇺🇸US-38.121.43.231-0129 | 96.377MB
-  - 🇺🇸US-38.121.43.18-0123 | 94.72MB
-  - 🇺🇸US-38.121.43.225-0126 | 85.994MB
-  - 🇳🇱NL-108.181.124.226-5143 | 84.058MB
-  - AE-151.241.19.29-0165 | 83.815MB
-  - 🇺🇸US-167.88.63.99-0130 | 81.888MB
-  - 🇺🇸US-38.22.17.129-0128 | 80.943MB
-  - AE-151.241.19.36-0150 | 78.928MB
-  - 🇬🇧GB-82.38.31.210-0145 | 71.983MB
-  - 🇬🇧GB-82.38.31.205-0176 | 70.449MB
-  - 🇬🇧GB-82.38.31.213-0153 | 69.186MB
-  - 🇳🇱NL-109.201.152.181-0210 | 69.145MB
-  - 🇬🇧GB-82.38.31.208-0171 | 68.632MB
-  - 🇬🇧GB-82.38.31.212-0183 | 68.328MB
-  - 🇬🇧GB-82.38.31.193-0188 | 67.967MB
-  - 🇳🇱NL-193.29.139.198-0179 | 67.511MB
-  - 🇬🇧GB-82.38.31.214-0151 | 67.237MB
-  - 🇬🇧GB-82.38.31.194-0166 | 66.926MB
-  - IT-202.50.253.18-0162 | 66.618MB
-  - IT-202.50.253.45-0163 | 66.312MB
-  - 🇬🇧GB-82.38.31.186-0157 | 66.217MB
-  - 🇬🇧GB-82.38.31.203-0148 | 66.085MB
-  - IT-202.50.253.27-0170 | 66.047MB
-  - 🇬🇧GB-82.38.31.192-0167 | 65.785MB
-  - IT-202.50.253.54-0180 | 65.561MB
-  - IT-202.50.253.72-0154 | 65.082MB
-  - IT-202.50.253.81-0152 | 64.592MB
-  - 🇬🇧GB-82.38.31.202-0141 | 64.502MB
-  - IT-202.50.253.63-0161 | 64.43MB
-  - IT-202.50.253.99-0159 | 64.091MB
-  - 🇺🇸US-38.128.66.32-0190 | 63.826MB
-  - 🇺🇸US-169.197.142.68-0142 | 63.791MB
-  - 🇬🇧GB-82.38.31.180-0143 | 63.633MB
-  - 🇬🇧GB-82.38.31.190-0146 | 63.493MB
-  - IT-202.50.253.36-0149 | 63.32MB
-  - 🇺🇸US-173.244.56.6-0131 | 63.285MB
-  - 🇬🇧GB-82.38.31.187-0175 | 63.216MB
-  - 🇬🇧GB-82.38.31.181-0137 | 62.958MB
-  - 🇬🇧GB-82.110.60.9-0186 | 62.924MB
-  - 🇺🇸US-172.111.36.123-0184 | 62.907MB
-  - 🇬🇧GB-82.38.31.191-0140 | 62.347MB
-  - 🇺🇸US-173.244.56.9-0127 | 62.113MB
+  - 🇺🇸US-193.151.160.9-0170 | 290.097MB
+  - 🇺🇸US-185.230.230.18-0120 | 267.937MB
+  - 🇺🇸US-45.86.51.18-0119 | 195.027MB
+  - 🇺🇸US-84.20.27.183-0175 | 191.796MB
+  - 🇺🇸US-193.151.163.18-0121 | 181.567MB
+  - AE-151.241.19.36-0174 | 154.641MB
+  - 🇬🇧GB-82.38.31.216-0138 | 109.766MB
+  - 🇳🇱NL-108.181.124.226-5152 | 106.435MB
+  - 🇳🇱NL-193.29.139.198-0146 | 105.226MB
+  - AE-151.241.19.29-0173 | 102.296MB
+  - 🇬🇧GB-82.38.31.186-0139 | 101.445MB
+  - 🇬🇧GB-82.38.31.214-0134 | 101.223MB
+  - 🇬🇧GB-82.38.31.180-0182 | 100.695MB
+  - 🇳🇱NL-193.29.139.168-0144 | 100.345MB
+  - 🇬🇧GB-82.38.31.217-0176 | 99.783MB
+  - 🇨🇦CA-137.184.174.93-0179 | 99.44MB
+  - 🇬🇧GB-82.38.31.193-0181 | 98.93MB
+  - 🇬🇧GB-185.176.206.9-0142 | 98.342MB
+  - 🇬🇧GB-82.38.31.208-0147 | 97.885MB
+  - 🇬🇧GB-82.38.31.184-0141 | 96.658MB
+  - 🇬🇧GB-82.38.31.187-0178 | 96.256MB
+  - 🇬🇧GB-82.38.31.194-0143 | 95.502MB
+  - 🇬🇧GB-82.38.31.178-0244 | 95.227MB
+  - 🇳🇱NL-193.29.139.147-0140 | 95.032MB
+  - 🇳🇱NL-109.201.152.181-0197 | 94.798MB
+  - 🇬🇧GB-82.38.31.210-0137 | 94.028MB
+  - 🇬🇧GB-82.38.31.192-0171 | 93.952MB
+  - 🇬🇧GB-82.38.31.179-0150 | 93.496MB
+  - 🇬🇧GB-82.38.31.189-0167 | 93.496MB
+  - 🇬🇧GB-82.38.31.191-0145 | 93.383MB
+  - 🇬🇧GB-82.38.31.212-0156 | 92.971MB
+  - 🇬🇧GB-82.38.31.205-0135 | 92.784MB
+  - 🇳🇱NL-193.29.139.223-0129 | 92.562MB
+  - IT-202.50.253.36-0158 | 91.069MB
+  - 🇺🇸US-38.121.43.231-0127 | 90.641MB
+  - 🇬🇧GB-82.38.31.181-0168 | 90.641MB
+  - 🇬🇧GB-82.38.31.206-0160 | 89.312MB
+  - IT-202.50.253.72-0152 | 88.832MB
+  - 🇬🇧GB-82.38.31.213-0133 | 88.628MB
+  - 🇬🇧GB-82.38.31.202-0189 | 87.755MB
+  - 🇬🇧GB-82.38.31.203-0136 | 87.589MB
+  - 🇺🇸US-38.22.17.129-0132 | 87.16MB
+  - 🇬🇧GB-82.38.31.207-0151 | 86.154MB
+  - IT-202.50.253.45-0159 | 85.329MB
+  - 🇬🇧GB-82.38.31.190-0166 | 84.891MB
+  - IT-202.50.253.27-0157 | 84.673MB
+  - 🇺🇸US-172.111.36.123-0126 | 84.58MB
+  - IT-202.50.253.63-0162 | 83.573MB
+  - UA-185.164.175.81-0154 | 83.392MB
+  - 🇺🇸US-193.151.160.18-0122 | 83.362MB
 - name: Tier 2 ⚡️
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱NL-193.29.139.168-0133 | 61.864MB
-  - UA-185.164.175.81-0173 | 61.864MB
-  - 🇳🇱NL-193.29.139.223-0147 | 61.749MB
-  - 🇬🇧GB-82.38.31.216-0136 | 61.683MB
-  - 🇺🇸US-149.40.57.138-0144 | 61.634MB
-  - IT-202.50.253.90-0226 | 61.617MB
-  - 🇺🇸US-162.251.62.31-0181 | 61.568MB
-  - 🇺🇸US-38.22.17.219-0155 | 60.872MB
-  - 🇬🇧GB-185.176.206.9-0124 | 60.76MB
-  - 🇺🇸US-23.150.152.38-0185 | 60.569MB
-  - 🇬🇧GB-82.38.31.207-0156 | 60.317MB
-  - 🇬🇧GB-82.38.31.206-0158 | 60.317MB
-  - 🇺🇸US-38.91.107.188-0177 | 60.144MB
-  - 🇺🇸US-149.40.57.134-0134 | 59.787MB
-  - 🇸🇬SG-149.88.107.74-0196 | 59.572MB
-  - 🇳🇱NL-193.29.139.147-0135 | 58.607MB
-  - 🇺🇸US-138.197.89.234-0200 | 58.518MB
-  - CH-186.190.215.251-0198 | 58.15MB
-  - SE-138.199.55.243-0191 | 57.946MB
-  - 🇺🇸US-38.91.100.39-0194 | 57.258MB
-  - 🇨🇦CA-137.184.174.93-0199 | 57.005MB
-  - 🇸🇬SG-149.88.107.47-0205 | 55.475MB
-  - 🇺🇸US-172.111.38.72-0240 | 55.105MB
-  - 🇸🇬SG-149.88.106.74-0195 | 54.688MB
-  - 🇫🇷FR-38.109.228.110-0189 | 48.408MB
-  - 🇸🇬SG-149.88.106.73-0207 | 42.965MB
-  - 🇪🇸ES-108.181.121.170-0206 | 42.136MB
-  - 🇬🇧GB-142.202.51.22-0174 | 41.531MB
-  - 🇫🇷FR-23.162.152.22-0193 | 40.735MB
-  - 🇸🇬SG-68.183.227.4-0203 | 40.134MB
-  - 🇬🇧GB-82.38.31.176-0266 | 39.783MB
-  - 🇺🇸US-149.40.57.133-0192 | 39.714MB
-  - 🇺🇸US-216.106.178.169-0160 | 39.13MB
-  - 🇬🇧GB-82.38.31.66-0215 | 38.985MB
-  - 🇬🇧GB-178.83.185.156-0224 | 38.699MB
-  - 🇬🇧GB-82.38.31.48-0217 | 38.647MB
-  - 🇬🇧GB-82.38.31.199-0249 | 37.635MB
-  - 🇫🇷FR-167.17.64.27-0201 | 37.338MB
-  - 🇬🇧GB-82.38.31.162-0216 | 36.393MB
-  - 🇬🇧GB-38.114.120.221-0313 | 34.759MB
-  - 🇬🇧GB-82.38.31.35-0220 | 30.472MB
-  - 🇬🇧GB-82.38.31.61-0222 | 27.784MB
-  - 🇬🇧GB-82.38.31.47-0218 | 25.018MB
-  - 🇬🇧GB-82.38.31.46-0223 | 24.846MB
-  - 🇬🇧GB-82.38.31.49-0221 | 24.679MB
-  - 🇬🇧GB-82.38.31.62-0225 | 24.451MB
-  - 🇫🇷FR-167.17.64.175-0202 | 24.153MB
-  - 🇬🇧GB-82.38.31.217-0169 | 23.235MB
-  - 🇬🇧GB-198.244.202.215-0178 | 22.553MB
-  - ZA-102.133.165.160-0229 | 22.415MB
+  - IT-202.50.253.81-0163 | 82.149MB
+  - IT-202.50.253.54-0155 | 79.937MB
+  - 🇺🇸US-38.121.43.225-0125 | 79.909MB
+  - IT-202.50.253.99-0161 | 79.607MB
+  - 🇺🇸US-149.40.57.134-0153 | 79.225MB
+  - IT-202.50.253.18-0148 | 78.288MB
+  - 🇺🇸US-169.197.142.68-0124 | 75.161MB
+  - 🇺🇸US-173.244.56.6-0131 | 73.12MB
+  - 🇺🇸US-38.22.17.219-0164 | 70.837MB
+  - 🇬🇧GB-82.110.60.9-0169 | 66.161MB
+  - 🇺🇸US-38.121.43.18-0123 | 65.972MB
+  - 🇺🇸US-167.88.63.99-0128 | 65.71MB
+  - 🇺🇸US-173.244.56.9-0192 | 65.431MB
+  - 🇺🇸US-149.40.57.133-0206 | 64.18MB
+  - 🇺🇸US-162.251.62.31-0172 | 63.668MB
+  - CH-186.190.215.251-0180 | 63.181MB
+  - 🇺🇸US-38.91.107.188-0183 | 61.848MB
+  - 🇺🇸US-149.40.57.138-0149 | 61.782MB
+  - 🇫🇷FR-172.99.189.142-0187 | 60.585MB
+  - IT-202.50.253.90-0204 | 59.896MB
+  - 🇬🇧GB-142.202.51.22-0203 | 57.629MB
+  - 🇺🇸US-38.91.100.39-0202 | 55.581MB
+  - 🇫🇷FR-23.162.152.22-0191 | 54.393MB
+  - SE-138.199.55.243-0188 | 52.637MB
+  - 🇺🇸US-95.215.201.18-0184 | 51.069MB
+  - 🇸🇬SG-149.88.107.74-0177 | 50.7MB
+  - 🇫🇷FR-38.109.228.110-0195 | 45.285MB
+  - 🇺🇸US-23.150.152.38-0193 | 43.514MB
+  - 🇬🇧GB-198.244.202.215-0209 | 42.981MB
+  - 🇬🇧GB-198.244.201.129-0205 | 41.509MB
+  - 🇺🇸US-38.128.66.32-0185 | 40.218MB
+  - IT-57.131.27.21-5149 | 33.39MB
+  - 🇬🇧GB-146.70.61.37-0130 | 32.651MB
+  - 🇺🇸US-138.197.89.234-0199 | 32.242MB
+  - 🇸🇬SG-149.88.106.74-0198 | 30.448MB
+  - 🇫🇷FR-167.17.64.27-0208 | 28.283MB
+  - 🇺🇸US-216.106.178.169-0194 | 27.383MB
+  - 🇸🇬SG-149.88.106.73-0196 | 26.818MB
+  - 🇸🇬SG-149.88.107.47-0200 | 24.664MB
+  - 🇺🇸US-172.111.38.72-0186 | 23.67MB
+  - CH-79.127.184.104-0226 | 23.461MB
+  - 🇸🇬SG-68.183.227.4-0201 | 23.424MB
+  - CH-23.166.88.127-0233 | 21.778MB
+  - 🇫🇷FR-167.17.64.175-0210 | 21.758MB
+  - 🇬🇧GB-82.38.31.61-0215 | 21.56MB
+  - 🇬🇧GB-38.114.120.221-0279 | 20.928MB
+  - 🇬🇧GB-82.38.31.66-0220 | 20.751MB
+  - 🇫🇷FR-167.17.64.22-0190 | 20.658MB
+  - 🇬🇧GB-82.38.31.62-0216 | 19.938MB
+  - 🇬🇧GB-82.38.31.47-0217 | 19.707MB
 - name: Tier 3 💎
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇫🇷FR-167.17.64.22-0212 | 22.398MB
-  - ZA-102.37.156.224-0230 | 21.778MB
-  - 🇨🇦CA-51.222.136.236-0231 | 21.481MB
-  - 🇫🇷FR-172.99.189.142-0264 | 19.733MB
-  - CH-23.166.88.127-0187 | 19.668MB
-  - 🇺🇸US-15.204.247.244-0234 | 18.811MB
-  - 🇺🇸US-15.204.233.41-0233 | 12.782MB
-  - 🇰🇷KR-132.145.80.230-1049 | 12.603MB
-  - 🇨🇦CA-51.222.12.127-0236 | 11.405MB
-  - 🇨🇦CA-51.222.155.32-0245 | 8.543MB
-  - 🇺🇸US-15.204.246.108-0235 | 8.065MB
-  - 🇨🇦CA-51.222.141.125-0238 | 7.924MB
-  - AT-152.53.1.57-0247 | 6.905MB
-  - 🇨🇦CA-51.79.85.185-0457 | 6.879MB
-  - 🇭🇰HK-213.176.92.148-0227 | 6.859MB
-  - 🇯🇵JP-168.138.205.100-0272 | 5.787MB
-  - 🇪🇸ES-5.188.181.201-0265 | 5.617MB
-  - 🇪🇸ES-5.188.181.201-0253 | 5.567MB
-  - 🇪🇸ES-5.188.181.201-0263 | 5.087MB
-  - 🇪🇸ES-5.188.181.201-0254 | 4.946MB
-  - 🇪🇸ES-5.188.181.201-5149 | 4.578MB
-  - 🇯🇵JP-168.138.205.100-0268 | 3.78MB
-  - 🇪🇸ES-5.188.181.201-0259 | 3.086MB
-  - 🇪🇸ES-5.188.181.201-0261 | 2.976MB
-  - 🇪🇸ES-5.188.181.201-7355 | 2.917MB
-  - 🇪🇸ES-5.188.181.201-0260 | 2.798MB
-  - CH-79.127.184.104-0211 | 2.203MB
-  - 🇪🇸ES-5.188.181.201-7359 | 2.139MB
-  - 🇬🇧GB-82.38.31.218-0282 | 1.466MB
-  - 🇺🇸US-15.204.247.206-0232 | 1.449MB
-  - 🇯🇵JP-84.247.155.196-0271 | 1.316MB
-  - 🇯🇵JP-84.247.155.196-0243 | 1.311MB
-  - 🇬🇧GB-82.38.31.219-0267 | 1.302MB
-  - 🇺🇸US-15.204.246.132-0237 | 1.301MB
-  - 🇬🇧GB-94.156.250.148-0246 | 1.298MB
-  - 🇺🇸US-157.254.38.210-0251 | 1.161MB
-  - 🇺🇸US-198.98.53.130-0197 | 1.16MB
-  - 🇮🇳IN-152.67.8.205-0248 | 1.085MB
-  - 🇬🇧GB-141.98.101.179-5172 | 1.075MB
-  - 🇬🇧GB-141.98.101.182-5152 | 0.935MB
-  - 🇷🇺RU-130.49.189.158-0280 | 0.682MB
-  - 🇬🇧GB-141.98.101.181-0481 | 0.365MB
-  - 🇬🇧GB-141.98.101.178-0482 | 0.362MB
-  - 🇺🇸US-23.230.52.119-0281 | 0.357MB
-  - 🇭🇰HK-156.245.232.239-0275 | 0.312MB
-  - 🇰🇷KR-211.233.33.228-0283 | 0.283MB
-  - 🇩🇪DE-156.67.120.205-0284 | 0.208MB
-  - RELAY-23.227.38.33-4786 | 0.12MB
-  - RELAY-188.114.97.111-5486 | 0.111MB
-  - 🇬🇧GB-82.38.31.189-0168 | 0.102MB
+  - 🇬🇧GB-178.83.185.156-0219 | 19.47MB
+  - 🇬🇧GB-82.38.31.49-0212 | 19.339MB
+  - 🇬🇧GB-82.38.31.48-0213 | 19.254MB
+  - 🇬🇧GB-82.38.31.162-0218 | 18.423MB
+  - 🇬🇧GB-82.38.31.35-0214 | 12.765MB
+  - 🇬🇧GB-82.38.31.46-0211 | 11.856MB
+  - 🇺🇸US-137.184.89.151-0118 | 9.054MB
+  - 🇪🇸ES-108.181.121.170-0221 | 8.544MB
+  - 🇩🇪DE-57.129.113.16-0230 | 8.389MB
+  - ZA-102.37.156.224-0223 | 6.955MB
+  - ZA-102.133.165.160-0224 | 6.259MB
+  - 🇨🇦CA-51.222.136.236-0235 | 6.142MB
+  - 🇺🇸US-15.204.247.206-0240 | 5.927MB
+  - 🇺🇸US-15.204.233.41-0227 | 5.353MB
+  - 🇺🇸US-15.204.246.108-0242 | 5.233MB
+  - 🇺🇸US-15.204.247.244-0231 | 4.459MB
+  - 🇺🇸US-15.204.246.132-0241 | 4.29MB
+  - 🇬🇧GB-94.156.250.148-0238 | 4.107MB
+  - 🇨🇦CA-51.222.141.125-0237 | 4.092MB
+  - RELAY-141.193.213.20-0266 | 3.709MB
+  - 🇪🇸ES-5.188.181.201-0245 | 2.847MB
+  - 🇪🇸ES-5.188.181.201-7342 | 2.476MB
+  - 🇪🇸ES-5.188.181.201-7340 | 2.207MB
+  - 🇨🇦CA-51.222.12.127-0251 | 1.996MB
+  - 🇯🇵JP-168.138.205.100-0265 | 1.928MB
+  - AT-152.53.1.57-0247 | 1.868MB
+  - 🇬🇧GB-82.38.31.176-0229 | 1.445MB
+  - 🇨🇦CA-51.79.85.185-0243 | 1.327MB
+  - 🇪🇸ES-5.188.181.201-0253 | 1.275MB
+  - 🇬🇧GB-82.38.31.219-0270 | 0.879MB
+  - 🇨🇦CA-51.222.155.32-0460 | 0.806MB
+  - 🇪🇸ES-5.188.181.201-0262 | 0.769MB
+  - 🇬🇧GB-141.98.101.178-0482 | 0.665MB
+  - 🇬🇧GB-141.98.101.182-0225 | 0.615MB
+  - 🇬🇧GB-141.98.101.181-0481 | 0.574MB
+  - 🇬🇧GB-141.98.101.179-0234 | 0.568MB
+  - RELAY-141.193.213.21-0268 | 0.481MB
+  - RELAY-141.193.213.20-0236 | 0.466MB
+  - 🇯🇵JP-168.138.205.100-0255 | 0.448MB
+  - 🇺🇸US-157.254.38.210-0252 | 0.393MB
+  - 🇺🇸US-198.98.53.130-0274 | 0.289MB
+  - 🇪🇸ES-5.188.181.201-0260 | 0.274MB
+  - 🇪🇸ES-5.188.181.201-5286 | 0.25MB
+  - 🇯🇵JP-84.247.155.196-0272 | 0.189MB
+  - 🇪🇸ES-5.188.181.201-5157 | 0.092MB
+  - 🇪🇸ES-5.188.181.201-5158 | 0.065MB
+  - 🇪🇸ES-5.188.181.201-5161 | 0.046MB
+  - 🇬🇧GB-82.38.31.218-0239 | 0.044MB
+  - 🇯🇵JP-84.247.155.196-0267 | 0.043MB
+  - 🇭🇰HK-213.176.92.148-0222 | 0.038MB
 - name: Tier 4 🗿
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇬🇧GB-82.38.31.179-0139 | 0.077MB
-  - 🇬🇧GB-82.38.31.184-0138 | 0.072MB
-  - 🇰🇷KR-152.69.230.170-0116 | 0.063MB
-  - 🇰🇷KR-13.124.228.70-0115 | 0.04MB
-  - 🇰🇷KR-43.200.177.138-0114 | 0.029MB
-  - 🇰🇷KR-193.122.110.139-0113 | 0.012MB
+  - 🇷🇺RU-130.49.189.158-0453 | 0.03MB
+  - 🇬🇧GB-82.38.31.199-0269 | 0.015MB
+  - 🇭🇰HK-156.245.232.239-0278 | 0.006MB
+  - 🇩🇪DE-156.67.120.205-0276 | 0.0MB
+  - 🇺🇸US-23.230.52.119-0275 | 0.0MB
+  - 🇺🇸US-45.9.10.103-4791 | 0.0MB
+  - RELAY-104.17.171.34-1082 | 0.0MB
+  - 🇰🇷KR-152.69.230.170-0116 | 0.0MB
+  - 🇰🇷KR-13.124.228.70-0115 | 0.0MB
+  - 🇰🇷KR-43.200.177.138-0114 | 0.0MB
+  - 🇰🇷KR-193.122.110.139-0113 | 0.0MB
   - RELAY-104.18.62.179-0111 | 0.0MB
   - RELAY-172.67.199.34-0110 | 0.0MB
   - RELAY-141.101.115.100-0108 | 0.0MB
@@ -1836,7 +1826,6 @@ proxy-groups:
   - 🇺🇸US-38.114.114.49-0106 | 0.0MB
   - 🇺🇸US-38.114.114.49-0105 | 0.0MB
   - 🇺🇸US-38.114.114.49-0104 | 0.0MB
-  - 🇬🇧GB-198.244.201.129-0182 | 0.0MB
   - RELAY-104.19.174.68-0103 | 0.0MB
   - 🇩🇪DE-64.190.63.222-0101 | 0.0MB
   - RELAY-141.193.213.20-0100 | 0.0MB
@@ -1856,23 +1845,19 @@ proxy-groups:
   - RELAY-203.30.190.190-0083 | 0.0MB
   - RELAY-203.30.189.189-0082 | 0.0MB
   - RELAY-203.30.188.188-0081 | 0.0MB
+  - 🇩🇪DE-172.104.240.130-0207 | 0.0MB
   - RELAY-203.24.108.8-0080 | 0.0MB
   - RELAY-185.162.228.228-0079 | 0.0MB
-  - 🇺🇸US-156.229.161.246-0204 | 0.0MB
   - RELAY-185.162.228.229-0078 | 0.0MB
   - RELAY-141.101.114.31-0077 | 0.0MB
   - RELAY-190.93.244.3-0076 | 0.0MB
-  - 🇺🇸US-43.110.53.59-0208 | 0.0MB
-  - 🇺🇸US-204.12.225.226-0209 | 0.0MB
   - RELAY-190.93.245.3-0075 | 0.0MB
   - RELAY-190.93.246.3-0074 | 0.0MB
   - RELAY-203.30.191.192-0073 | 0.0MB
-  - 🇩🇪DE-172.104.240.130-0213 | 0.0MB
-  - 🇩🇪DE-172.104.240.130-0214 | 0.0MB
   - RELAY-188.114.99.10-0072 | 0.0MB
   - RELAY-23.227.38.39-0071 | 0.0MB
   - RELAY-203.30.190.191-0070 | 0.0MB
   - RELAY-203.30.189.190-0069 | 0.0MB
-  - 🇩🇪DE-57.129.113.16-0219 | 0.0MB
+  - RELAY-203.30.188.189-0068 | 0.0MB
 rules:
 - MATCH,Global ©️
