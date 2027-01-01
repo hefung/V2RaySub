@@ -1,1 +1,1 @@
-  - {name: 🇺🇸 美国 CloudFlare节点, server: 104.26.4.57, port: 443, type: trojan, password: bpb-trojan, sni: kargar001.pages.dev, skip-cert-verify: false}
+  - {name: 🇺🇸 美国 V2CROSS.COM, server: 172.99.190.83, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
